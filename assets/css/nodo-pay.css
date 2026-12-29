@@ -1,0 +1,206 @@
+/* Nodo Pay: black and white only, Bricolage Grotesque. The avatar always stands alone, with rounded corners (22%). */
+
+@font-face {
+	font-family: "Nodo Bricolage";
+	src: url("../fonts/bricolage.woff2") format("woff2");
+	font-weight: 200 800;
+	font-display: swap;
+}
+
+/* ---------- Checkout label ---------- */
+
+/* Classic checkout: the logo floats to the right end of the row, away from the name. */
+.wc_payment_method.payment_method_nodo_pay > label img.nodo-pay-logo {
+	float: right;
+	width: 32px;
+	height: 32px;
+	max-height: 32px;
+	margin: -2px 0 0 16px;
+	border-radius: 22%;
+}
+
+/* Block checkout. */
+.nodo-pay-label {
+	display: flex;
+	align-items: center;
+	width: 100%;
+	gap: 16px;
+}
+.nodo-pay-label__text {
+	font-weight: 600;
+}
+.nodo-pay-label img.nodo-pay-label__logo {
+	margin-left: auto;
+	width: 32px;
+	height: 32px;
+	max-height: 32px;
+	border-radius: 22%;
+	flex: none;
+}
+.nodo-pay-desc {
+	line-height: 1.5;
+}
+
+/* ---------- Status box on the order page ---------- */
+
+.nodo-pay-box {
+	font-family: "Nodo Bricolage", system-ui, sans-serif;
+	background: #fff;
+	color: #111;
+	border: 2px solid #111;
+	border-radius: 20px;
+	padding: 24px;
+	margin: 0 0 32px;
+	max-width: 560px;
+}
+.nodo-pay-box__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 12px;
+}
+.nodo-pay-box__name {
+	font-size: 20px;
+	font-weight: 700;
+	letter-spacing: -0.2px;
+}
+.nodo-pay-box__logo {
+	width: 32px;
+	height: 32px;
+	border-radius: 22%;
+}
+.nodo-pay-box__msg {
+	font-size: 17px;
+	line-height: 1.45;
+	margin: 0 0 16px;
+}
+.nodo-pay-box[data-state="paid"] .nodo-pay-box__msg {
+	margin: 0;
+	font-weight: 600;
+}
+.nodo-pay-box__btn,
+.nodo-pay-box__btn:visited {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 52px;
+	padding: 0 32px;
+	border-radius: 999px;
+	background: #111;
+	color: #fff !important;
+	font-weight: 700;
+	font-size: 17px;
+	text-decoration: none !important;
+}
+.nodo-pay-box__btn:hover,
+.nodo-pay-box__btn:focus-visible {
+	background: #000;
+	outline: 2px solid #111;
+	outline-offset: 3px;
+}
+.nodo-pay-box__hint {
+	font-size: 14px;
+	color: #555;
+	margin: 12px 0 0;
+}
+
+/* ---------- Settings page (wp-admin) ---------- */
+
+.nodo-pay-admin__head {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	max-width: 760px;
+	margin-top: 16px;
+}
+.nodo-pay-admin__title {
+	font-family: "Nodo Bricolage", system-ui, sans-serif;
+	font-size: 28px;
+	font-weight: 700;
+	margin: 0;
+	padding: 0;
+}
+.nodo-pay-admin__chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	border: 1px solid #111;
+	border-radius: 999px;
+	padding: 4px 12px;
+	font-weight: 600;
+	color: #111;
+	background: #fff;
+}
+.nodo-pay-admin__chip::before {
+	content: "";
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #111;
+}
+.nodo-pay-admin__chip--off::before {
+	background: #fff;
+	border: 1px solid #111;
+}
+.nodo-pay-admin__logo {
+	margin-left: auto;
+	width: 40px;
+	height: 40px;
+	border-radius: 22%;
+}
+.nodo-pay-admin__lead {
+	font-size: 14px;
+	max-width: 760px;
+}
+.nodo-pay-admin__warn {
+	max-width: 760px;
+	border-left: 4px solid #111;
+	background: #fff;
+	padding: 10px 14px;
+}
+.nodo-pay-copy {
+	font-family: ui-monospace, Menlo, monospace;
+}
+
+/* Guide for stores without an account. */
+.nodo-pay-admin__signup {
+	max-width: 760px;
+	background: #fff;
+	border: 1px solid #111;
+	border-radius: 16px;
+	padding: 18px 22px;
+	margin: 12px 0 8px;
+}
+.nodo-pay-admin__signup-title {
+	font-family: "Nodo Bricolage", system-ui, sans-serif;
+	font-size: 17px;
+	font-weight: 700;
+	margin: 0 0 8px;
+}
+.nodo-pay-admin__steps {
+	margin: 0 0 14px 18px;
+}
+.nodo-pay-admin__button,
+.nodo-pay-admin__button:visited {
+	display: inline-block;
+	background: #111;
+	color: #fff !important;
+	border-radius: 999px;
+	padding: 10px 22px;
+	font-weight: 600;
+	text-decoration: none;
+}
+.nodo-pay-admin__button:hover,
+.nodo-pay-admin__button:focus-visible {
+	background: #000;
+	outline: 2px solid #111;
+	outline-offset: 2px;
+}
+.nodo-pay-admin__manual {
+	color: #555;
+	margin: 12px 0 0;
+}
+.nodo-pay-admin__manual a {
+	color: #111;
+	font-weight: 600;
+}

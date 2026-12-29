@@ -1,0 +1,367 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Nodo Pay package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Nodo Pay 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 16:09-0400\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: nodo-pay.php:53
+msgid "Nodo Pay needs WooCommerce to be installed and active."
+msgstr ""
+
+#: nodo-pay.php:79
+msgid "Settings"
+msgstr ""
+
+#: nodo-pay.php:80
+msgid "Open account"
+msgstr ""
+
+#: nodo-pay.php:110
+msgid ""
+"To accept USDT and USDC you need a Nodo Pay account. Open it, verify your "
+"business once and paste your key in the settings."
+msgstr ""
+
+#: nodo-pay.php:111 includes/class-nodo-pay-gateway.php:234
+msgid "Open my Nodo Pay account"
+msgstr ""
+
+#: nodo-pay.php:112
+msgid "Go to settings"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:28
+msgid ""
+"Accept USDT and USDC. The money reaches your bank in pesos, dollars or euros."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:50
+msgid "Enable"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:52
+msgid "Show Nodo Pay at checkout"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:56
+msgid "API key"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:58
+msgid ""
+"In the Nodo app: Perfil → Ajustes → Integración API → Crear llave. It starts "
+"with nodo_live_ (or nodo_test_ for tests)."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:63
+msgid "Payment notice (webhook)"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:65
+msgid ""
+"Paste this address in the app, on the API screen, so paid orders update by "
+"themselves."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:68
+msgid "Webhook secret"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:70
+msgid "The app shows it (whsec_…) the first time you save the address above."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:75
+msgid "Name customers see"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:80
+msgid "Text customers see"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:82
+msgid ""
+"Pay with USDT or USDC from your wallet or exchange. We take you to the "
+"payment page with the exact amount."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:85
+msgid "Network shown first"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:92
+msgid "Customers can always pay with either one."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:95
+msgid "After checkout"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:99
+msgid "Open the Nodo Pay payment page"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:100
+msgid "Stay in the store, with a \"Pay now\" button and live status"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:150
+msgid ""
+"Nodo Pay: the API key should start with nodo_live_ or nodo_test_. It was not "
+"saved."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:164
+msgid "Nodo Pay: the webhook secret starts with whsec_. It was not saved."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:189
+msgid ""
+"Nodo Pay: this is a test key (nodo_test_). Test keys only work on a test "
+"site prepared by Nodo. Use your nodo_live_ key."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:204
+msgid "Nodo Pay is connected."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:219
+msgid "Connected · test mode"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:219
+msgid "Connected"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:222
+msgid "Not connected"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:228
+msgid "Don't have a Nodo Pay account yet?"
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:230
+msgid "Open your account and verify your business (only once)."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:231
+msgid "Save the bank account where you want to receive your money."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:232
+msgid "In the Nodo app, create your key and paste it below."
+msgstr ""
+
+#. translators: %s: currency code
+#: includes/class-nodo-pay-gateway.php:241
+#, php-format
+msgid ""
+"Your store uses %s. Nodo Pay shows up at checkout when the store currency is "
+"USD, EUR or DOP."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:303
+msgid "We could not find your order. Please try again."
+msgstr ""
+
+#. translators: %s: error code from the API
+#: includes/class-nodo-pay-gateway.php:313
+#, php-format
+msgid "Nodo Pay: the charge could not be created (%s)."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:333
+msgid "Nodo Pay: waiting for payment."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:355
+msgid ""
+"This amount is below the minimum for paying with USDT or USDC. Please choose "
+"another payment method."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:360
+msgid "Nodo Pay is busy right now. Please try again in a few seconds."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:362
+msgid ""
+"We could not start the payment with Nodo Pay. Please try again or choose "
+"another payment method."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:376
+msgid ""
+"Nodo Pay: the key was not accepted. Check that you copied it whole and that "
+"it was not revoked."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:378
+msgid ""
+"Nodo Pay: this key is not valid here. Use the nodo_live_ key from the app."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:380
+msgid ""
+"Nodo Pay: your business is not enabled to collect yet (verification "
+"pending). Write to us from the app."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:382
+msgid "Nodo Pay: the API is not open yet for your account."
+msgstr ""
+
+#: includes/class-nodo-pay-gateway.php:384
+msgid "Nodo Pay: we could not reach Nodo. Try again in a few minutes."
+msgstr ""
+
+#. translators: %s: error code
+#: includes/class-nodo-pay-gateway.php:387
+#, php-format
+msgid "Nodo Pay: the connection check failed (%s)."
+msgstr ""
+
+#. translators: 1: charge code, 2: date and time
+#: includes/class-nodo-pay-orders.php:150
+#, php-format
+msgid "Nodo Pay: charge %1$s created. It can be paid until %2$s."
+msgstr ""
+
+#. translators: 1: charge code, 2: amount, 3: currency
+#: includes/class-nodo-pay-orders.php:289
+#, php-format
+msgid ""
+"Nodo Pay: charge %1$s was paid, but its amount (%2$s %3$s) does not match "
+"this order. Check it before shipping."
+msgstr ""
+
+#. translators: 1: charge code, 2: charge code
+#: includes/class-nodo-pay-orders.php:306
+#, php-format
+msgid ""
+"Nodo Pay: charge %1$s was also paid, but this order was already paid with "
+"charge %2$s. Check whether the customer paid twice."
+msgstr ""
+
+#. translators: %s: charge code
+#: includes/class-nodo-pay-orders.php:320
+#, php-format
+msgid "Nodo Pay: payment received for charge %s."
+msgstr ""
+
+#. translators: %s: charge code
+#: includes/class-nodo-pay-orders.php:342
+#, php-format
+msgid "Nodo Pay: the money for charge %s reached your bank."
+msgstr ""
+
+#. translators: %s: charge code
+#: includes/class-nodo-pay-orders.php:367
+#, php-format
+msgid ""
+"Nodo Pay: charge %s expired without payment. The customer can pay again from "
+"the order link."
+msgstr ""
+
+#: includes/class-nodo-pay-orders.php:541
+msgid "Payment received. Thank you!"
+msgstr ""
+
+#: includes/class-nodo-pay-orders.php:542
+msgid ""
+"Your order is waiting for payment. Send the exact amount shown on the "
+"payment page."
+msgstr ""
+
+#: includes/class-nodo-pay-orders.php:543
+msgid "We received a payment and the store is checking it."
+msgstr ""
+
+#: includes/class-nodo-pay-orders.php:544
+msgid "The time to pay this order ran out."
+msgstr ""
+
+#: includes/class-nodo-pay-orders.php:554
+msgid "Pay now"
+msgstr ""
+
+#: includes/class-nodo-pay-orders.php:555
+msgid "This page updates by itself when the payment arrives."
+msgstr ""
+
+#: includes/class-nodo-pay-orders.php:557
+msgid "Pay again"
+msgstr ""
+
+#: includes/class-nodo-pay-orders.php:558
+msgid "If you already sent the payment, contact the store before paying again."
+msgstr ""
+
+#. translators: %s: charge id
+#: includes/class-nodo-pay-orders.php:684
+#, php-format
+msgid "Nodo Pay: charge %s was linked to this order by its reference."
+msgstr ""
+
+#. translators: %s: order number
+#: includes/class-nodo-pay-orders.php:761
+#, php-format
+msgid "Order %s"
+msgstr ""
+
+
+#. translators: 1: amount received, 2: amount asked (both in US dollars)
+#: includes/class-nodo-pay-orders.php:336
+#, php-format
+msgid "Nodo Pay: the customer sent %1$s of %2$s USD. The rest was too small to send on any network, so the charge counts as paid."
+msgstr ""
+
+msgid "You are not allowed to do this."
+msgstr ""
+
+msgid "Connected. Your store can take payments with Nodo Pay now."
+msgstr ""
+
+msgid "The connection was not approved. Nothing changed."
+msgstr ""
+
+msgid "The connection could not be completed. Tap \"Connect with Nodo Pay\" to try again."
+msgstr ""
+
+msgid "To accept USDT and USDC, connect your store with your Nodo Pay account. No account yet? You open it and verify your business on the way."
+msgstr ""
+
+msgid "Connect with Nodo Pay"
+msgstr ""
+
+msgid "Connect your store in one step"
+msgstr ""
+
+msgid "Tap \"Connect with Nodo Pay\" and sign in to your Nodo account."
+msgstr ""
+
+msgid "No account yet? Open it there and verify your business (only once), then save your bank account."
+msgstr ""
+
+msgid "Confirm with Face ID. You come back here connected, with nothing to copy."
+msgstr ""
+
+msgid "Prefer to do it by hand? Create a key in the Nodo app and paste it below."
+msgstr ""
+
+msgid "Connect again with Nodo Pay"
+msgstr ""

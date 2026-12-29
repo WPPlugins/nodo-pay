@@ -3,7 +3,7 @@
  * Plugin Name:       Nodo Pay
  * Plugin URI:        https://docs.nodoia.app
  * Description:       Accept USDT and USDC with Nodo Pay. The money reaches your bank in pesos, dollars or euros.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Author:            Nodo
  * Author URI:        https://nodoia.app
  * Text Domain:       nodo-pay
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'NODO_PAY_VERSION', '1.0.0' );
+define( 'NODO_PAY_VERSION', '1.0.1' );
 define( 'NODO_PAY_FILE', __FILE__ );
 define( 'NODO_PAY_DIR', plugin_dir_path( __FILE__ ) );
 define( 'NODO_PAY_URL', plugin_dir_url( __FILE__ ) );
@@ -39,13 +39,30 @@ add_action(
 	}
 );
 
+/**
+ * Spanish ships with the plugin: every es_* site reads it until WordPress.org has a language pack for its locale.
+ * Any other language comes from translate.wordpress.org, loaded by WordPress itself.
+ */
+function nodo_pay_load_spanish() {
+	$locale = determine_locale();
+	if ( 0 !== strpos( $locale, 'es_' ) ) {
+		return;
+	}
+	$pack = WP_LANG_DIR . '/plugins/nodo-pay-' . $locale;
+	if ( is_readable( $pack . '.l10n.php' ) || is_readable( $pack . '.mo' ) ) {
+		return;
+	}
+	load_textdomain( 'nodo-pay', NODO_PAY_DIR . 'languages/nodo-pay-es_ES.mo', $locale );
+}
+add_action( 'init', 'nodo_pay_load_spanish', -10 );
+add_action( 'change_locale', 'nodo_pay_load_spanish' );
+
 add_action( 'plugins_loaded', 'nodo_pay_init', 11 );
 
 /**
  * Loads the gateway once WooCommerce is there.
  */
 function nodo_pay_init() {
-	// Translations come from translate.wordpress.org (language packs), loaded by WordPress itself.
 	if ( ! class_exists( 'WC_Payment_Gateway' ) ) {
 		add_action(
 			'admin_notices',

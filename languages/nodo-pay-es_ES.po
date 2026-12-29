@@ -1,0 +1,252 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Nodo Pay 1.0.0\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: nodo-pay\n"
+
+msgid "Nodo Pay needs WooCommerce to be installed and active."
+msgstr "Nodo Pay necesita que WooCommerce esté instalado y activo."
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Open account"
+msgstr "Abrir cuenta"
+
+msgid "To accept USDT and USDC you need a Nodo Pay account. Open it, verify your business once and paste your key in the settings."
+msgstr "Para recibir pagos en USDT y USDC necesitas una cuenta de Nodo Pay. Ábrela, verifica tu negocio una sola vez y pega tu llave en los ajustes."
+
+msgid "Open my Nodo Pay account"
+msgstr "Abrir mi cuenta de Nodo Pay"
+
+msgid "Go to settings"
+msgstr "Ir a los ajustes"
+
+msgid "Accept USDT and USDC. The money reaches your bank in pesos, dollars or euros."
+msgstr "Recibe pagos en USDT o USDC y el dinero llega a tu banco en pesos, dólares o euros."
+
+msgid "Enable"
+msgstr "Activar"
+
+msgid "Show Nodo Pay at checkout"
+msgstr "Mostrar Nodo Pay al pagar"
+
+msgid "API key"
+msgstr "Llave de API"
+
+msgid "In the Nodo app: Perfil → Ajustes → Integración API → Crear llave. It starts with nodo_live_ (or nodo_test_ for tests)."
+msgstr "En la app de Nodo: Perfil → Ajustes → Integración API → Crear llave. Empieza con nodo_live_ (o nodo_test_ para pruebas)."
+
+msgid "Payment notice (webhook)"
+msgstr "Aviso de pago (webhook)"
+
+msgid "Paste this address in the app, on the API screen, so paid orders update by themselves."
+msgstr "Pega esta dirección en la app, en la pantalla de API, para que los pedidos pagados se actualicen solos."
+
+msgid "Webhook secret"
+msgstr "Secreto del webhook"
+
+msgid "The app shows it (whsec_…) the first time you save the address above."
+msgstr "La app te lo muestra (whsec_…) la primera vez que guardas la dirección de arriba."
+
+msgid "Name customers see"
+msgstr "Nombre que ve el cliente"
+
+msgid "Text customers see"
+msgstr "Texto que ve el cliente"
+
+msgid "Pay with USDT or USDC from your wallet or exchange. We take you to the payment page with the exact amount."
+msgstr "Paga con USDT o USDC desde tu billetera o tu exchange. Te llevamos a la página de pago con el monto exacto."
+
+msgid "Network shown first"
+msgstr "Red que se muestra primero"
+
+msgid "Customers can always pay with either one."
+msgstr "El cliente siempre puede pagar con cualquiera de las dos."
+
+msgid "After checkout"
+msgstr "Después de pagar"
+
+msgid "Open the Nodo Pay payment page"
+msgstr "Abrir la página de pago de Nodo Pay"
+
+msgid "Stay in the store, with a \"Pay now\" button and live status"
+msgstr "Quedarse en la tienda, con un botón \"Pagar ahora\" y el estado en vivo"
+
+msgid "Nodo Pay: the API key should start with nodo_live_ or nodo_test_. It was not saved."
+msgstr "Nodo Pay: la llave debe empezar con nodo_live_ o nodo_test_. No se guardó."
+
+msgid "Nodo Pay: the webhook secret starts with whsec_. It was not saved."
+msgstr "Nodo Pay: el secreto del webhook empieza con whsec_. No se guardó."
+
+msgid "Nodo Pay: this is a test key (nodo_test_). Test keys only work on a test site prepared by Nodo. Use your nodo_live_ key."
+msgstr "Nodo Pay: esta es una llave de prueba (nodo_test_). Las llaves de prueba solo funcionan en un sitio de prueba preparado por Nodo. Usa tu llave nodo_live_."
+
+msgid "Nodo Pay is connected."
+msgstr "Nodo Pay está conectado."
+
+msgid "Connected · test mode"
+msgstr "Conectado · modo prueba"
+
+msgid "Connected"
+msgstr "Conectado"
+
+msgid "Not connected"
+msgstr "Sin conectar"
+
+msgid "Don't have a Nodo Pay account yet?"
+msgstr "¿Aún no tienes cuenta en Nodo Pay?"
+
+msgid "Open your account and verify your business (only once)."
+msgstr "Abre tu cuenta y verifica tu negocio (una sola vez)."
+
+msgid "Save the bank account where you want to receive your money."
+msgstr "Guarda la cuenta de banco donde quieres recibir tu dinero."
+
+msgid "In the Nodo app, create your key and paste it below."
+msgstr "En la app de Nodo, crea tu llave y pégala abajo."
+
+#, php-format
+msgid "Your store uses %s. Nodo Pay shows up at checkout when the store currency is USD, EUR or DOP."
+msgstr "Tu tienda usa %s. Nodo Pay aparece al pagar cuando la moneda de la tienda es USD, EUR o DOP."
+
+msgid "We could not find your order. Please try again."
+msgstr "No encontramos tu pedido. Inténtalo de nuevo."
+
+#, php-format
+msgid "Nodo Pay: the charge could not be created (%s)."
+msgstr "Nodo Pay: no se pudo crear el enlace de pago (%s)."
+
+msgid "Nodo Pay: waiting for payment."
+msgstr "Nodo Pay: esperando el pago."
+
+msgid "This amount is below the minimum for paying with USDT or USDC. Please choose another payment method."
+msgstr "Este monto está por debajo del mínimo para pagar con USDT o USDC. Elige otra forma de pago."
+
+msgid "Nodo Pay is busy right now. Please try again in a few seconds."
+msgstr "Nodo Pay está ocupado en este momento. Inténtalo de nuevo en unos segundos."
+
+msgid "We could not start the payment with Nodo Pay. Please try again or choose another payment method."
+msgstr "No pudimos iniciar el pago con Nodo Pay. Inténtalo de nuevo o elige otra forma de pago."
+
+msgid "Nodo Pay: the key was not accepted. Check that you copied it whole and that it was not revoked."
+msgstr "Nodo Pay: la llave no fue aceptada. Revisa que la copiaste completa y que no fue revocada."
+
+msgid "Nodo Pay: this key is not valid here. Use the nodo_live_ key from the app."
+msgstr "Nodo Pay: esta llave no sirve aquí. Usa la llave nodo_live_ de la app."
+
+msgid "Nodo Pay: your business is not enabled to collect yet (verification pending). Write to us from the app."
+msgstr "Nodo Pay: tu negocio todavía no está habilitado para recibir pagos (verificación pendiente). Escríbenos desde la app."
+
+msgid "Nodo Pay: the API is not open yet for your account."
+msgstr "Nodo Pay: la API todavía no está abierta para tu cuenta."
+
+msgid "Nodo Pay: we could not reach Nodo. Try again in a few minutes."
+msgstr "Nodo Pay: no pudimos conectar con Nodo. Inténtalo de nuevo en unos minutos."
+
+#, php-format
+msgid "Nodo Pay: the connection check failed (%s)."
+msgstr "Nodo Pay: falló la prueba de conexión (%s)."
+
+#, php-format
+msgid "Nodo Pay: charge %1$s created. It can be paid until %2$s."
+msgstr "Nodo Pay: enlace de pago %1$s creado. Se puede pagar hasta el %2$s."
+
+#, php-format
+msgid "Nodo Pay: charge %1$s was paid, but its amount (%2$s %3$s) does not match this order. Check it before shipping."
+msgstr "Nodo Pay: se recibió el pago %1$s, pero su monto (%2$s %3$s) no coincide con este pedido. Revísalo antes de enviar."
+
+#, php-format
+msgid "Nodo Pay: charge %1$s was also paid, but this order was already paid with charge %2$s. Check whether the customer paid twice."
+msgstr "Nodo Pay: también se recibió el pago %1$s, pero este pedido ya se había pagado con %2$s. Revisa si el cliente pagó dos veces."
+
+#, php-format
+msgid "Nodo Pay: payment received for charge %s."
+msgstr "Nodo Pay: pago %s recibido."
+
+#, php-format
+msgid "Nodo Pay: the money for charge %s reached your bank."
+msgstr "Nodo Pay: el dinero del pago %s llegó a tu banco."
+
+#, php-format
+msgid "Nodo Pay: charge %s expired without payment. The customer can pay again from the order link."
+msgstr "Nodo Pay: el enlace de pago %s venció sin recibir el pago. El cliente puede volver a pagar desde el enlace del pedido."
+
+msgid "Payment received. Thank you!"
+msgstr "Pago recibido. ¡Gracias!"
+
+msgid "Your order is waiting for payment. Send the exact amount shown on the payment page."
+msgstr "Tu pedido está esperando el pago. Envía el monto exacto que aparece en la página de pago."
+
+msgid "We received a payment and the store is checking it."
+msgstr "Recibimos un pago y la tienda lo está revisando."
+
+msgid "The time to pay this order ran out."
+msgstr "Se acabó el tiempo para pagar este pedido."
+
+msgid "Pay now"
+msgstr "Pagar ahora"
+
+msgid "This page updates by itself when the payment arrives."
+msgstr "Esta página se actualiza sola cuando llega el pago."
+
+msgid "Pay again"
+msgstr "Pagar de nuevo"
+
+msgid "If you already sent the payment, contact the store before paying again."
+msgstr "Si ya enviaste el pago, escribe a la tienda antes de pagar de nuevo."
+
+#, php-format
+msgid "Nodo Pay: charge %s was linked to this order by its reference."
+msgstr "Nodo Pay: el pago %s se vinculó a este pedido por su referencia."
+
+#, php-format
+msgid "Order %s"
+msgstr "Pedido %s"
+
+
+#. translators: 1: amount received, 2: amount asked (both in US dollars)
+#: includes/class-nodo-pay-orders.php:336
+#, php-format
+msgid "Nodo Pay: the customer sent %1$s of %2$s USD. The rest was too small to send on any network, so the charge counts as paid."
+msgstr "Nodo Pay: el cliente envió %1$s de %2$s USD. Lo que faltaba era muy poco para enviarlo por cualquier red, así que se da por pagado."
+
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+msgid "Connected. Your store can take payments with Nodo Pay now."
+msgstr "Conectado. Tu tienda ya puede recibir pagos con Nodo Pay."
+
+msgid "The connection was not approved. Nothing changed."
+msgstr "No se aprobó la conexión. No cambió nada."
+
+msgid "The connection could not be completed. Tap \"Connect with Nodo Pay\" to try again."
+msgstr "No se pudo completar la conexión. Toca \"Conectar con Nodo Pay\" para intentarlo de nuevo."
+
+msgid "To accept USDT and USDC, connect your store with your Nodo Pay account. No account yet? You open it and verify your business on the way."
+msgstr "Para recibir pagos en USDT y USDC, conecta tu tienda con tu cuenta de Nodo Pay. ¿Aún no tienes cuenta? La abres y verificas tu negocio en el camino."
+
+msgid "Connect with Nodo Pay"
+msgstr "Conectar con Nodo Pay"
+
+msgid "Connect your store in one step"
+msgstr "Conecta tu tienda en un paso"
+
+msgid "Tap \"Connect with Nodo Pay\" and sign in to your Nodo account."
+msgstr "Toca \"Conectar con Nodo Pay\" y entra a tu cuenta de Nodo."
+
+msgid "No account yet? Open it there and verify your business (only once), then save your bank account."
+msgstr "¿Aún no tienes cuenta? Ábrela ahí y verifica tu negocio (una sola vez); luego guarda tu cuenta de banco."
+
+msgid "Confirm with Face ID. You come back here connected, with nothing to copy."
+msgstr "Confirma con Face ID. Vuelves aquí ya conectado, sin copiar nada."
+
+msgid "Prefer to do it by hand? Create a key in the Nodo app and paste it below."
+msgstr "¿Prefieres hacerlo a mano? Crea una llave en la app de Nodo y pégala abajo."
+
+msgid "Connect again with Nodo Pay"
+msgstr "Conectar de nuevo con Nodo Pay"

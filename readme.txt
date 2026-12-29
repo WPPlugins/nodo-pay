@@ -4,7 +4,7 @@ Tags: woocommerce, payments, usdt, usdc, stablecoin
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -126,6 +126,9 @@ Yes. It works with both the block checkout and the classic checkout.
 
 == Changelog ==
 
+= 1.0.1 =
+* Spanish included: the settings, the checkout and the order notes show in Spanish on stores that use any Spanish locale.
+
 = 1.0.0 =
 * First public release.
 * Payment method for the block and classic checkout.
@@ -136,6 +139,9 @@ Yes. It works with both the block checkout and the classic checkout.
 * Translation-ready (text domain: nodo-pay).
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+The plugin now includes Spanish.
 
 = 1.0.0 =
 First public release.
